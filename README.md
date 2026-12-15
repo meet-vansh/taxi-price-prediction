@@ -4,7 +4,7 @@ An end-to-end Machine Learning project that estimates taxi trip prices using **P
 
 ## ✨ Live App
 
-> Add your deployed Streamlit app URL here after deployment.
+URL="https://taxi-price-prediction.streamlit.app/"
 
 ## 📌 Project Overview
 
