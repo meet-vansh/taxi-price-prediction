@@ -95,12 +95,5 @@ taxi-trip-pricing-deployment/
 
 This project is built for learning and demonstration purposes. Predictions are estimates based on patterns in the supplied dataset; they are not guaranteed real-world taxi fares.
 
-## 👨‍💻 Author
 
-**Meet Vansh**
 
-- GitHub: [meet-vansh](https://github.com/meet-vansh)
-
----
-
-If you find this project useful, feel free to ⭐ the repository.
