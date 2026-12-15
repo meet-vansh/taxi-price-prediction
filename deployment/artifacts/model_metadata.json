@@ -1,0 +1,23 @@
+{
+    "train": {
+        "r2": 0.9588368055228507,
+        "adjusted_r2": 0.9523009700638835,
+        "mae": 4.889675124427978,
+        "mse": 59.946106875312665
+    },
+    "test": {
+        "r2": 0.9139876115300166,
+        "adjusted_r2": 0.8099726301244553,
+        "mae": 6.484756431606177,
+        "mse": 201.04353807789948
+    },
+    "model": {
+        "type": "Polynomial Regression",
+        "degree": 2,
+        "regressor": "LinearRegression",
+        "polynomial_features": 104,
+        "training_rows": 760,
+        "testing_rows": 191,
+        "random_state": 42
+    }
+}
